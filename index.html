@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVAPAY Brasil — soluções financeiras simples, rápidas e seguras.">
+  <title>NOVAPAY Brasil</title>
+  <style>
+    :root {
+      --green: #087a4b;
+      --green-dark: #075c3a;
+      --green-light: #eaf7f0;
+      --white: #ffffff;
+      --text: #17251f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 85% 15%, rgba(8, 122, 75, 0.12), transparent 25rem),
+        linear-gradient(135deg, var(--white), var(--green-light));
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--green-dark);
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: var(--white);
+      background: var(--green);
+      box-shadow: 0 10px 28px rgba(8, 122, 75, 0.22);
+    }
+
+    main {
+      max-width: 1120px;
+      min-height: calc(100vh - 98px);
+      margin: 0 auto;
+      padding: 72px 24px 48px;
+    }
+
+    .hero {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border: 1px solid rgba(8, 122, 75, 0.16);
+      border-radius: 999px;
+      color: var(--green-dark);
+      background: rgba(255, 255, 255, 0.72);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 700px;
+      color: var(--green-dark);
+      font-size: clamp(48px, 8vw, 88px);
+      line-height: 0.96;
+      letter-spacing: -0.07em;
+    }
+
+    .subtitle {
+      max-width: 620px;
+      margin: 28px 0 36px;
+      color: #506158;
+      font-size: clamp(18px, 2vw, 23px);
+      line-height: 1.55;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 14px;
+      color: var(--white);
+      background: var(--green);
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 16px 36px rgba(8, 122, 75, 0.22);
+    }
+
+    .cta:hover { background: var(--green-dark); }
+
+    footer {
+      max-width: 1120px;
+      margin: 24px auto 0;
+      padding: 24px;
+      color: #6a7971;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 20px 18px; }
+      main { padding: 48px 18px 36px; }
+      h1 { letter-spacing: -0.055em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>NOVAPAY Brasil</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="eyebrow">Pagamentos simples e seguros</span>
+      <h1 id="hero-title">Sua vida financeira em movimento.</h1>
+      <p class="subtitle">
+        Uma experiência moderna para pagar, receber e acompanhar suas finanças com clareza.
+      </p>
+      <a class="cta" href="mailto:contato@novapay.com.br">
+        Fale com a NOVAPAY
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>© 2026 NOVAPAY Brasil</footer>
+</body>
+</html>
